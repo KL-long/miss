@@ -28,13 +28,8 @@ jobs:
       - name: Upload result
         uses: actions/upload-artifact@v4
         with:
-          name: env-result
+          name: env-result-0102
           path: 大模型学习/01_Python工程能力/02_核心语法与高级特性/result.json
-
-
-
-
-jobs:
   chapter0101:
     runs-on: ubuntu-latest
     defaults:
@@ -58,5 +53,5 @@ jobs:
       - name: Upload result
         uses: actions/upload-artifact@v4
         with:
-          name: env-result
+          name: env-result-0101
           path: 大模型学习/01_Python工程能力/01_环境与依赖管理/result.json
