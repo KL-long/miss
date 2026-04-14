@@ -1,0 +1,62 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  chapter0102:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: "大模型学习/01_Python工程能力/02_核心语法与高级特性"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install deps
+        run: |
+          python -m pip install -U pip setuptools wheel
+          pip install transformers==4.40.0 datasets==2.19.1 torch
+
+      - name: Run health script
+        run: python run.py
+
+      - name: Upload result
+        uses: actions/upload-artifact@v4
+        with:
+          name: env-result
+          path: 大模型学习/01_Python工程能力/02_核心语法与高级特性/result.json
+
+
+
+
+jobs:
+  chapter0101:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: "大模型学习/01_Python工程能力/01_环境与依赖管理"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install deps
+        run: |
+          python -m pip install -U pip setuptools wheel
+          pip install transformers==4.40.0 datasets==2.19.1 torch
+
+      - name: Run health script
+        run: python run.py
+
+      - name: Upload result
+        uses: actions/upload-artifact@v4
+        with:
+          name: env-result
+          path: 大模型学习/01_Python工程能力/01_环境与依赖管理/result.json

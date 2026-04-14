@@ -1,0 +1,37 @@
+# Python virtual environments
+.venv/
+**/.venv/
+**/.venv_main/
+**/.venv_alt/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Build/binary artifacts
+*.dll
+*.pdb
+*.so
+*.dylib
+*.exe
+
+# Archives and installers
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.whl
+
+# Model/checkpoint artifacts
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.onnx
+*.safetensors
+
+# Runtime outputs
+result.json
+*.log
